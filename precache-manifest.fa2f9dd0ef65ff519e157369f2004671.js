@@ -1,11 +1,11 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "9d6b8ce9450c23e4eaea8f897181a1bf",
+    "revision": "fa9ad1264201172ccc3ec1782d1b2005",
     "url": "/trivia-react-redux/index.html"
   },
   {
-    "revision": "80abf48237b17826d9bc",
-    "url": "/trivia-react-redux/static/css/main.07373938.chunk.css"
+    "revision": "b81a0e38625076e7025c",
+    "url": "/trivia-react-redux/static/css/main.6daaae23.chunk.css"
   },
   {
     "revision": "7a907854c6f3421615b5",
@@ -16,7 +16,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/trivia-react-redux/static/js/2.bcf23917.chunk.js.LICENSE"
   },
   {
-    "revision": "80abf48237b17826d9bc",
+    "revision": "b81a0e38625076e7025c",
     "url": "/trivia-react-redux/static/js/main.0f5efe40.chunk.js"
   },
   {
