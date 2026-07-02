@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/trivia-react-redux/precache-manifest.cb6a2fd05d2900696466fbb27c53cf17.js"
+  "/trivia-react-redux/precache-manifest.c2fb2c210ef10f9a58c8cbc1e8b98075.js"
 );
 
 self.addEventListener('message', (event) => {
