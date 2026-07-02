@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/trivia-react-redux/static/css/main.07373938.chunk.css",
+    "main.js": "/trivia-react-redux/static/js/main.11f842cf.chunk.js",
+    "main.js.map": "/trivia-react-redux/static/js/main.11f842cf.chunk.js.map",
+    "runtime-main.js": "/trivia-react-redux/static/js/runtime-main.460e2238.js",
+    "runtime-main.js.map": "/trivia-react-redux/static/js/runtime-main.460e2238.js.map",
+    "static/js/2.bcf23917.chunk.js": "/trivia-react-redux/static/js/2.bcf23917.chunk.js",
+    "static/js/2.bcf23917.chunk.js.map": "/trivia-react-redux/static/js/2.bcf23917.chunk.js.map",
+    "index.html": "/trivia-react-redux/index.html",
+    "precache-manifest.cb6a2fd05d2900696466fbb27c53cf17.js": "/trivia-react-redux/precache-manifest.cb6a2fd05d2900696466fbb27c53cf17.js",
+    "service-worker.js": "/trivia-react-redux/service-worker.js",
+    "static/css/main.07373938.chunk.css.map": "/trivia-react-redux/static/css/main.07373938.chunk.css.map",
+    "static/js/2.bcf23917.chunk.js.LICENSE": "/trivia-react-redux/static/js/2.bcf23917.chunk.js.LICENSE",
+    "static/media/trivia.png": "/trivia-react-redux/static/media/trivia.466d153e.png"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.460e2238.js",
+    "static/js/2.bcf23917.chunk.js",
+    "static/css/main.07373938.chunk.css",
+    "static/js/main.11f842cf.chunk.js"
+  ]
+}
